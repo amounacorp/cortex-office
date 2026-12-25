@@ -21,3 +21,10 @@ Compilation : Actions → « Build (Windows/Linux/macOS) » → Run workflow. Pa
 AGPLv3 avec les conditions additionnelles d'ONLYOFFICE (voir `LICENSE`) : mentions d'origine conservées, versions modifiées
 signalées avec leurs dates (`MODIFICATIONS.txt`, historique git), page « À propos » qui nomme ONLYOFFICE comme développeur
 d'origine et donne accès à la licence, aucune marque ni logo ONLYOFFICE utilisés comme marque.
+
+## ⚠ Nom du dépôt
+
+Le dépôt s'appelle `cortex-office` (13 caractères) et non `cortex-office-desktop` : sur les machines Windows de GitHub, le
+dossier de compilation répète deux fois ce nom, et certains modèles de documents dépassaient alors la limite de 260 caractères
+des chemins Windows (installateur en échec, « The system cannot find the path specified »). Euro-Office (`DesktopEditors`,
+14 caractères) est juste sous la limite : ne pas choisir un nom plus long.
