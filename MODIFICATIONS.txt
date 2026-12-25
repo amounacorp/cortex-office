@@ -5,3 +5,9 @@ Modifications to DesktopEditors
 The modifications made by the Euro-Office contributors are listed, with their dates, in the
 git history: https://github.com/Euro-Office/DesktopEditors/commits
 Release packages ship the full dated record as MODIFICATIONS.txt.
+
+Modifications to Cortex Office Desktop
+This version was further modified by Amouna Corp from 2026-12-25 to build Cortex Office Desktop:
+brand (name, icons, logos, splash screen, Windows installer: github.com/amounacorp/cortex-office-brand)
+and build configuration. The changes are listed, with their dates, in the git history:
+https://github.com/amounacorp/cortex-office-desktop/commits
